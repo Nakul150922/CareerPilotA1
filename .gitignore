@@ -1,0 +1,21 @@
+# secrets and local config
+.env
+.env.*
+!.env.example
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# trained artefacts and private datasets (never commit)
+backend/models/
+backend/data/private/
+*.private.csv
+# node / editors / os
+node_modules/
+package-lock.json
+.vscode/
+.idea/
+.DS_Store
+*.log

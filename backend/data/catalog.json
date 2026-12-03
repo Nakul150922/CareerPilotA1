@@ -1,0 +1,559 @@
+{
+  "_note": "Labels and multipliers were carried over from the original SalaryML prototype. Multipliers are UNVERIFIED author assumptions, not statistically derived; see docs/MODEL_METHODOLOGY.md.",
+  "roles": [
+    {
+      "key": "intern",
+      "label": "Intern / Entry Level",
+      "min_typical_years": 0
+    },
+    {
+      "key": "junior_engineer",
+      "label": "Junior Engineer",
+      "min_typical_years": 0
+    },
+    {
+      "key": "software_engineer",
+      "label": "Software Engineer (Mid)",
+      "min_typical_years": 0
+    },
+    {
+      "key": "senior_software_engineer",
+      "label": "Senior Software Engineer",
+      "min_typical_years": 5
+    },
+    {
+      "key": "staff_engineer",
+      "label": "Staff Engineer",
+      "min_typical_years": 8
+    },
+    {
+      "key": "principal_engineer",
+      "label": "Principal Engineer",
+      "min_typical_years": 12
+    },
+    {
+      "key": "distinguished_engineer",
+      "label": "Distinguished Engineer",
+      "min_typical_years": 15
+    },
+    {
+      "key": "frontend_engineer",
+      "label": "Frontend Engineer",
+      "min_typical_years": 0
+    },
+    {
+      "key": "backend_engineer",
+      "label": "Backend Engineer",
+      "min_typical_years": 0
+    },
+    {
+      "key": "fullstack_engineer",
+      "label": "Full Stack Engineer",
+      "min_typical_years": 0
+    },
+    {
+      "key": "mobile_engineer",
+      "label": "Mobile Engineer (iOS/Android)",
+      "min_typical_years": 0
+    },
+    {
+      "key": "devops_engineer",
+      "label": "DevOps / SRE Engineer",
+      "min_typical_years": 0
+    },
+    {
+      "key": "security_engineer",
+      "label": "Security Engineer",
+      "min_typical_years": 0
+    },
+    {
+      "key": "embedded_engineer",
+      "label": "Embedded / Systems Engineer",
+      "min_typical_years": 0
+    },
+    {
+      "key": "data_analyst",
+      "label": "Data Analyst",
+      "min_typical_years": 0
+    },
+    {
+      "key": "data_engineer",
+      "label": "Data Engineer",
+      "min_typical_years": 0
+    },
+    {
+      "key": "data_scientist",
+      "label": "Data Scientist",
+      "min_typical_years": 0
+    },
+    {
+      "key": "ml_engineer",
+      "label": "ML Engineer",
+      "min_typical_years": 0
+    },
+    {
+      "key": "ai_researcher",
+      "label": "AI / Research Scientist",
+      "min_typical_years": 0
+    },
+    {
+      "key": "analytics_engineer",
+      "label": "Analytics Engineer",
+      "min_typical_years": 0
+    },
+    {
+      "key": "product_manager",
+      "label": "Product Manager",
+      "min_typical_years": 0
+    },
+    {
+      "key": "senior_pm",
+      "label": "Senior Product Manager",
+      "min_typical_years": 6
+    },
+    {
+      "key": "director_pm",
+      "label": "Director of Product",
+      "min_typical_years": 10
+    },
+    {
+      "key": "ux_designer",
+      "label": "UX Designer",
+      "min_typical_years": 0
+    },
+    {
+      "key": "ux_researcher",
+      "label": "UX Researcher",
+      "min_typical_years": 0
+    },
+    {
+      "key": "product_designer",
+      "label": "Product Designer",
+      "min_typical_years": 0
+    },
+    {
+      "key": "tech_lead",
+      "label": "Tech Lead",
+      "min_typical_years": 6
+    },
+    {
+      "key": "engineering_manager",
+      "label": "Engineering Manager",
+      "min_typical_years": 6
+    },
+    {
+      "key": "senior_em",
+      "label": "Senior Engineering Manager",
+      "min_typical_years": 9
+    },
+    {
+      "key": "director_eng",
+      "label": "Director of Engineering",
+      "min_typical_years": 10
+    },
+    {
+      "key": "vp_engineering",
+      "label": "VP of Engineering",
+      "min_typical_years": 14
+    },
+    {
+      "key": "cto",
+      "label": "CTO",
+      "min_typical_years": 12
+    },
+    {
+      "key": "qa_engineer",
+      "label": "QA Engineer",
+      "min_typical_years": 0
+    },
+    {
+      "key": "technical_writer",
+      "label": "Technical Writer",
+      "min_typical_years": 0
+    },
+    {
+      "key": "solutions_architect",
+      "label": "Solutions Architect",
+      "min_typical_years": 0
+    },
+    {
+      "key": "it_admin",
+      "label": "IT Administrator",
+      "min_typical_years": 0
+    }
+  ],
+  "industries": [
+    {
+      "key": "big_tech",
+      "label": "Big Tech (FAANG+)",
+      "multiplier": 1.55,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "quant_finance",
+      "label": "Quant / HFT Finance",
+      "multiplier": 1.6,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "crypto",
+      "label": "Crypto / Web3",
+      "multiplier": 1.38,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "ai_startup",
+      "label": "AI / ML Startup",
+      "multiplier": 1.32,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "fintech",
+      "label": "FinTech / Banking",
+      "multiplier": 1.28,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "growth_startup",
+      "label": "Growth Stage Startup (B/C)",
+      "multiplier": 1.18,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "cloud_saas",
+      "label": "Cloud / SaaS",
+      "multiplier": 1.22,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "defense_aerospace",
+      "label": "Defense / Aerospace",
+      "multiplier": 1.1,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "startup",
+      "label": "Early Startup (Seed/A)",
+      "multiplier": 0.92,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "ecommerce",
+      "label": "E-Commerce / Retail",
+      "multiplier": 1.06,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "gaming",
+      "label": "Gaming",
+      "multiplier": 1.04,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "media_ad",
+      "label": "Media / Advertising",
+      "multiplier": 0.98,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "healthcare",
+      "label": "Healthcare / MedTech",
+      "multiplier": 0.96,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "edtech",
+      "label": "EdTech",
+      "multiplier": 0.88,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "consulting",
+      "label": "Consulting / Agency",
+      "multiplier": 0.93,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "insurance",
+      "label": "Insurance",
+      "multiplier": 0.9,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "government",
+      "label": "Government / Non-profit",
+      "multiplier": 0.7,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "education",
+      "label": "Traditional Education",
+      "multiplier": 0.72,
+      "multiplier_status": "unverified_assumption"
+    },
+    {
+      "key": "it_services",
+      "label": "IT Services / Outsourcing",
+      "multiplier": 1.0,
+      "multiplier_status": "no_adjustment_applied"
+    }
+  ],
+  "locations": [
+    {
+      "key": "sf",
+      "label": "San Francisco Bay Area",
+      "currency": "USD",
+      "us_city_multiplier": 1.55
+    },
+    {
+      "key": "nyc",
+      "label": "New York City",
+      "currency": "USD",
+      "us_city_multiplier": 1.38
+    },
+    {
+      "key": "seattle",
+      "label": "Seattle, WA",
+      "currency": "USD",
+      "us_city_multiplier": 1.33
+    },
+    {
+      "key": "boston",
+      "label": "Boston, MA",
+      "currency": "USD",
+      "us_city_multiplier": 1.24
+    },
+    {
+      "key": "la",
+      "label": "Los Angeles, CA",
+      "currency": "USD",
+      "us_city_multiplier": 1.18
+    },
+    {
+      "key": "austin",
+      "label": "Austin, TX",
+      "currency": "USD",
+      "us_city_multiplier": 1.08
+    },
+    {
+      "key": "denver",
+      "label": "Denver, CO",
+      "currency": "USD",
+      "us_city_multiplier": 1.04
+    },
+    {
+      "key": "chicago",
+      "label": "Chicago, IL",
+      "currency": "USD",
+      "us_city_multiplier": 1.06
+    },
+    {
+      "key": "miami",
+      "label": "Miami, FL",
+      "currency": "USD",
+      "us_city_multiplier": 1.02
+    },
+    {
+      "key": "raleigh",
+      "label": "Raleigh-Durham, NC",
+      "currency": "USD",
+      "us_city_multiplier": 1.01
+    },
+    {
+      "key": "remote_us",
+      "label": "Remote (US-based)",
+      "currency": "USD",
+      "us_city_multiplier": 1.14
+    },
+    {
+      "key": "midwest",
+      "label": "US Midwest / South",
+      "currency": "USD",
+      "us_city_multiplier": 0.9
+    },
+    {
+      "key": "london",
+      "label": "London, UK",
+      "currency": "GBP",
+      "us_city_multiplier": null
+    },
+    {
+      "key": "zurich",
+      "label": "Zurich / Geneva",
+      "currency": "CHF",
+      "us_city_multiplier": null
+    },
+    {
+      "key": "amsterdam",
+      "label": "Amsterdam",
+      "currency": "EUR",
+      "us_city_multiplier": null
+    },
+    {
+      "key": "berlin",
+      "label": "Berlin, Germany",
+      "currency": "EUR",
+      "us_city_multiplier": null
+    },
+    {
+      "key": "paris",
+      "label": "Paris, France",
+      "currency": "EUR",
+      "us_city_multiplier": null
+    },
+    {
+      "key": "toronto",
+      "label": "Toronto / Vancouver, CA",
+      "currency": "CAD",
+      "us_city_multiplier": null
+    },
+    {
+      "key": "sydney",
+      "label": "Sydney / Melbourne, AU",
+      "currency": "AUD",
+      "us_city_multiplier": null
+    },
+    {
+      "key": "singapore",
+      "label": "Singapore",
+      "currency": "SGD",
+      "us_city_multiplier": null
+    },
+    {
+      "key": "dubai",
+      "label": "Dubai, UAE",
+      "currency": "AED",
+      "us_city_multiplier": null
+    },
+    {
+      "key": "tokyo",
+      "label": "Tokyo, Japan",
+      "currency": "JPY",
+      "us_city_multiplier": null
+    },
+    {
+      "key": "bangalore",
+      "label": "Bangalore, India",
+      "currency": "INR",
+      "us_city_multiplier": null
+    },
+    {
+      "key": "delhi_ncr",
+      "label": "Delhi NCR (Delhi / Gurgaon / Noida), India",
+      "currency": "INR",
+      "us_city_multiplier": null
+    },
+    {
+      "key": "hyderabad",
+      "label": "Hyderabad, India",
+      "currency": "INR",
+      "us_city_multiplier": null
+    },
+    {
+      "key": "pune",
+      "label": "Pune, India",
+      "currency": "INR",
+      "us_city_multiplier": null
+    },
+    {
+      "key": "mumbai",
+      "label": "Mumbai, India",
+      "currency": "INR",
+      "us_city_multiplier": null
+    },
+    {
+      "key": "chennai",
+      "label": "Chennai, India",
+      "currency": "INR",
+      "us_city_multiplier": null
+    },
+    {
+      "key": "india_other",
+      "label": "India (other city)",
+      "currency": "INR",
+      "us_city_multiplier": null
+    }
+  ],
+  "education": [
+    {
+      "key": "highschool",
+      "label": "High School / GED"
+    },
+    {
+      "key": "bootcamp",
+      "label": "Bootcamp / Self-taught"
+    },
+    {
+      "key": "associate",
+      "label": "Associate Degree"
+    },
+    {
+      "key": "bachelor",
+      "label": "Bachelor's Degree"
+    },
+    {
+      "key": "master",
+      "label": "Master's Degree"
+    },
+    {
+      "key": "phd",
+      "label": "PhD / Doctorate"
+    },
+    {
+      "key": "ivy_league",
+      "label": "Top-tier University (MIT/Stanford/Ivy)"
+    }
+  ],
+  "currencies": {
+    "USD": {
+      "symbol": "$",
+      "name": "US Dollar (equiv)",
+      "rounding": 1000
+    },
+    "GBP": {
+      "symbol": "£",
+      "name": "British Pound",
+      "rounding": 1000
+    },
+    "CHF": {
+      "symbol": "CHF",
+      "name": "Swiss Franc",
+      "rounding": 1000
+    },
+    "EUR": {
+      "symbol": "€",
+      "name": "Euro",
+      "rounding": 1000
+    },
+    "CAD": {
+      "symbol": "CA$",
+      "name": "Canadian Dollar",
+      "rounding": 1000
+    },
+    "AUD": {
+      "symbol": "A$",
+      "name": "Australian Dollar",
+      "rounding": 1000
+    },
+    "SGD": {
+      "symbol": "S$",
+      "name": "Singapore Dollar",
+      "rounding": 1000
+    },
+    "JPY": {
+      "symbol": "¥",
+      "name": "Japanese Yen",
+      "rounding": 100000
+    },
+    "AED": {
+      "symbol": "AED",
+      "name": "UAE Dirham",
+      "rounding": 1000
+    },
+    "INR": {
+      "symbol": "₹",
+      "name": "Indian Rupee",
+      "rounding": 10000
+    }
+  }
+}
